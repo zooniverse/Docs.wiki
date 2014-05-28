@@ -8,8 +8,6 @@ Make sure you have emailed rob@zooniverse.org and requested the project you want
 
 Once you're confirmed as a translator visit translations.zooniverse.org/#/projects and sign in - then select the correct project. Your account should allow you access and you'll see a list of the languages already underway - either join one or start a new one with ’New Locale'. You should see all the text blocks on the site (it can take a moment to load sometimes so be patient).
 
-![Translation Screenshot](https://www.dropbox.com/s/uc7v5hcc5e1hfx0/Screenshot%202014-05-28%2013.46.01.png)
-
 You just need to put the translated version of each block in the white box, and press save. Sometimes there is HTML in the text and we need you to keep the structure correct, but it should allow you flexibility in making the words fit around the links, etc.
 
 Other people may also join you and help. So if you see that text is 'missing' it might just be that someone else has already translated it. If you click 'up to date' on the left you'll see all the completed translations and can even edit them if they are not correct.
