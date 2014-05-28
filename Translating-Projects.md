@@ -16,7 +16,7 @@ Other people may also join you and help. So if you see that text is 'missing' it
 
 ![MWP in Polish](https://raw.githubusercontent.com/zooniverse/Docs/master/Images/translations/mwp-translated.png)
 
-There is a button on the left with a label "Deploy". When you click it, a message will appear across the top of the screen with a link. Clicking the link will load the site with the current version of the translations. Note this is for testing purposes only. You'll still have to contact Robert Simpson (rob@zooniverse.org) of Chris Snyder (cs@zooniverse.org) if you think the translation is ready for the public.
+There is a button on the left with a label "Deploy". When you click it, a message will appear across the top of the screen with a link. Clicking the link will load the site with the current version of the translations. Note this is for testing purposes only. You'll still have to contact Robert Simpson (rob@zooniverse.org) or Chris Snyder (cs@zooniverse.org) if you think the translation is ready for the public.
 
 ### Translations Discussion Group
 We have a Google Group (web forum) for translators - just request an invite if you’d like to join. It’s at https://groups.google.com/forum/#!forum/zooniverse-translations.
