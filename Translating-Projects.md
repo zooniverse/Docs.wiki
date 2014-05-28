@@ -10,6 +10,8 @@ Once you're confirmed as a translator visit translations.zooniverse.org/#/projec
 
 You just need to put the translated version of each block in the white box, and press save. Sometimes there is HTML in the text and we need you to keep the structure correct, but it should allow you flexibility in making the words fit around the links, etc.
 
+![Translation Screenshot](https://raw.githubusercontent.com/zooniverse/Docs/master/Images/translations/translation-screenshot.png)
+
 Other people may also join you and help. So if you see that text is 'missing' it might just be that someone else has already translated it. If you click 'up to date' on the left you'll see all the completed translations and can even edit them if they are not correct.
 
 There is a button on the left with a label "Deploy". When you click it, a message will appear across the top of the screen with a link. Clicking the link will load the site with the current version of the translations. Note this is for testing purposes only. You'll still have to contact Robert Simpson (rob@zooniverse.org) of Chris Snyder (cs@zooniverse.org) if you think the translation is ready for the public.
