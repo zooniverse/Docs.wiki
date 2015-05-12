@@ -4,7 +4,7 @@ Visualisation of current and pending translations can [be found here](http://zoo
 
 ### How to Translate
 
-Make sure you have emailed rob@zooniverse.org and requested the project you want to translate and the language you want to translate into. _You need to have classified at least once on the project_.
+Make sure you have emailed cs@zooniverse.org and requested the project you want to translate and the language you want to translate into. _You need to have classified at least once on the project_.
 
 Once you're confirmed as a translator visit translations.zooniverse.org/#/projects and sign in - then select the correct project. Your account should allow you access and you'll see a list of the languages already underway - either join one or start a new one with ’New Locale'. You should see all the text blocks on the site (it can take a moment to load sometimes so be patient).
 
